@@ -1,0 +1,21 @@
+switch statement
+
+
+syntax()
+
+choice 
+
+switch(number){
+
+    case num :
+
+        statement:
+        break;
+
+    case num1 :
+        statement:
+        break;
+
+    default:
+        statement:    
+}
