@@ -1,0 +1,12 @@
+Associative Array
+
+key value pair data mention  developer ko karna padta ahai 
+
+$data = Array("name" => "manish", "age" => 23 "dob" => 2003)
+
+$data['name']
+
+
+foreach( $data as $x=> $y){
+    echo "$x  = $y <br>"
+}

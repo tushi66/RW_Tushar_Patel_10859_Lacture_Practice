@@ -1,0 +1,22 @@
+Multidimensional Array
+
+indexed array and Associative array
+
+ 1. indexed Multidimensional Array
+ 
+ $data= array(10, 20 , 30, 40, 50)
+
+
+ $data= array(array(10, 20) , array(30, 40, 50))
+
+ 2 .. multi Associative Array
+
+ $record = array("fruit => array("apple", "Banana", "orange"));.
+
+                "veg" => array(" tomoto" => 70, "pototo" => 80);
+                "juice" => array(" apple" => 70, "mango" => 80);
+
+$record['fruit]['veg]['juice'];
+
+
+
